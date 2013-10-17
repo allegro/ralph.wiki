@@ -1,0 +1,29 @@
+We use github Pull Requests for accepting patches. You should keep in mind couple of rules to be successfully 
+merged into mainstream repository.
+
+1. Your Pull Requests should be well documented. Use description field for elaborate what is purpose of this change, and what is the impact of change.
+2. Unit tests - if you provide new functionality, it is required to have unit tests for it. You can provide functional tests as well.
+3. Your patch should meet coding standards described below.
+
+## Coding standards
+
+1. We are pep8 http://www.python.org/dev/peps/pep-0008/ compatible.
+2. Indentation: 4 real spaces. No tabs.
+3. For docstrings - wer are also http://www.python.org/dev/peps/pep-0257/ compatible
+4. Keep imports well sorted!
+5. Keep code as simple as possible.
+6. Don't use backslash to break the line, use ( and other breaking characters where possible to break line.
+7. Leave additional comma on the last line in case of this scenario:
+
+GOOD:
+dict(
+    one=1,
+    thwo=2,
+)
+
+BAD:
+
+dict(
+    one=1,
+    thwo=2
+)
