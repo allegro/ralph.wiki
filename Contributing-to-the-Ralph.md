@@ -17,12 +17,12 @@ merged into mainstream repository.
 7. Leave additional comma on the last line in case of this scenario:
 
 GOOD:
-dict(
-    one=1,
-    thwo=2,
-)
- BAD:
-dict(
-    one=1,
-    thwo=2
-)
+    dict(
+        one=1,
+        two=2,
+    )
+BAD:
+    dict(
+        one=1,
+        two=2
+    )
