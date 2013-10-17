@@ -4,6 +4,7 @@ merged into mainstream repository.
 1. Your Pull Requests should be well documented. Use description field for elaborate what is purpose of this change, and what is the impact of change.
 2. Unit tests - if you provide new functionality, it is required to have unit tests for it. You can provide functional tests as well.
 3. Your patch should meet coding standards described below.
+4. Provide link to CI system passing the tests. We use internally buildbot hooked into the pull requests, but you can use Travis CI as well. 
 
 ## Coding standards
 
