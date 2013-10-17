@@ -16,15 +16,15 @@ merged into mainstream repository.
 6. Don't use backslash to break the line, use ( and other breaking characters where possible to break line.
 7. Leave additional comma on the last line in case of this scenario:
 
-GOOD:
-dict(
-    one=1,
-    thwo=2,
-)
+> GOOD:
+> dict(
+>     one=1,
+>     thwo=2,
+> )
 
-BAD:
+> BAD:
 
-dict(
-    one=1,
-    thwo=2
-)
+> dict(
+>     one=1,
+>     thwo=2
+> )
