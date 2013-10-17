@@ -1,0 +1,1 @@
+# Here will be stored new development ideas and plans for Contributors 
