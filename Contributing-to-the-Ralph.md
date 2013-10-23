@@ -15,7 +15,7 @@ merged into mainstream repository.
 
 BAD:
 
-    from ralph.discovery.models_network import DataCenter, DiscoveryQueue, IPAddress, IPAlias, Network,    NetworkKind, NetworkTerminator  # długość przekracza 79 znaków
+    from ralph.discovery.models_network import DataCenter, DiscoveryQueue, IPAddress, IPAlias, Network,    NetworkKind, NetworkTerminator
 
 GOOD:
 
@@ -26,7 +26,7 @@ GOOD:
     IPAlias,
     Network,
     NetworkKind,
-    NetworkTerminator,  # przecinek na końcu wymagany
+    NetworkTerminator,  # comma here is required!
     )
 
 5. Keep code as simple as possible.
