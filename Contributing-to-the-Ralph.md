@@ -19,15 +19,15 @@ BAD:
 
 GOOD:
 
-    from ralph.discovery.models_network import (
-    DataCenter,
-    DiscoveryQueue,
-    IPAddress,
-    IPAlias,
-    Network,
-    NetworkKind,
-    NetworkTerminator,  # comma here is required!
-    )
+     from ralph.discovery.models_network import (
+          DataCenter,
+          DiscoveryQueue,
+          IPAddress,
+          IPAlias,
+          Network,
+          NetworkKind,
+          NetworkTerminator,  # comma here is required!
+     )
 
 5. Keep code as simple as possible.
 6. Don't use backslash to break the line, use ( and other breaking characters where possible to break line.
