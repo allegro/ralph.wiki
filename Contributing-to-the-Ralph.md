@@ -11,11 +11,11 @@ merged into mainstream repository.
 1. We are pep8 http://www.python.org/dev/peps/pep-0008/ compatible.
 2. Indentation: 4 real spaces. No tabs.
 3. For docstrings - wer are also http://www.python.org/dev/peps/pep-0257/ compatible
-4. Imports: keep imports well sorted! If line width>=79 znaków, break line using following notation:
+4. Imports: keep imports well sorted! If line width>=79 chars, break line using following notation:
 
 BAD:
 
-    from ralph.discovery.models_network import DataCenter, DiscoveryQueue, IPAddress, IPAlias, Network,    NetworkKind, NetworkTerminator
+    from ralph.discovery.models_network import DataCenter, DiscoveryQueue, IPAddress, IPAlias, Network,    NetworkKind, NetworkTerminator  # length > 79
 
 GOOD:
 
