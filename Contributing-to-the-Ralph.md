@@ -11,7 +11,24 @@ merged into mainstream repository.
 1. We are pep8 http://www.python.org/dev/peps/pep-0008/ compatible.
 2. Indentation: 4 real spaces. No tabs.
 3. For docstrings - wer are also http://www.python.org/dev/peps/pep-0257/ compatible
-4. Keep imports well sorted!
+4. Imports: keep imports well sorted! If line width>=79 znaków, break line using following notation:
+
+BAD:
+
+    from ralph.discovery.models_network import DataCenter, DiscoveryQueue, IPAddress, IPAlias, Network,    NetworkKind, NetworkTerminator  # długość przekracza 79 znaków
+
+GOOD:
+
+    from ralph.discovery.models_network import (
+    DataCenter,
+    DiscoveryQueue,
+    IPAddress,
+    IPAlias,
+    Network,
+    NetworkKind,
+    NetworkTerminator,  # przecinek na końcu wymagany
+    )
+
 5. Keep code as simple as possible.
 6. Don't use backslash to break the line, use ( and other breaking characters where possible to break line.
 7. Leave additional comma on the last line in case of this scenario:
@@ -29,3 +46,5 @@ BAD:
         one=1,
         two=2
     )
+
+8. Line width must be <= 80 chars. 
