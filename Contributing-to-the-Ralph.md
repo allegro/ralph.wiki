@@ -1,4 +1,4 @@
-## Contributing patches
+### Contributing patches
 
 We use github Pull Requests for accepting patches. Keep in mind couple of rules to be successfully 
 merged into mainstream repository.
@@ -8,7 +8,7 @@ merged into mainstream repository.
 3. Your patch should meet coding standards described below.
 4. Provide link to CI system passing the tests. We use internally buildbot hooked into the pull requests, but you can use Travis CI as well. 
 
-## Coding standards
+### Coding standards
 
 1. We are pep8 http://www.python.org/dev/peps/pep-0008/ compatible.
 2. Indentation: 4 real spaces. No tabs.
