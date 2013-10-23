@@ -1,3 +1,5 @@
+## Contributing patches
+
 We use github Pull Requests for accepting patches. Keep in mind couple of rules to be successfully 
 merged into mainstream repository.
 
