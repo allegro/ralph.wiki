@@ -1,4 +1,5 @@
-
+Problem
+=======
 ``pip install ralph-assets`` doesn't compile on OSX Mavericks because `setproctitle` dependency fails on compilation step:
 
 > In file included from src/spt_status.h:13:
@@ -13,7 +14,10 @@
 
 >  __builtin___strlcpy_chk (dest, src, len, __darwin_obsz (dest))
 
-to fix this please set environment variable:
+Fixing
+======
+
+You can easily fix this, by setting following  environment variable:
 
 > export CFLAGS=-D_FORTIFY_SOURCE=0
 
