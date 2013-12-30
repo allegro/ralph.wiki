@@ -1,5 +1,5 @@
 Problem
-=======
+-------
 ``pip install ralph-assets`` doesn't compile on OSX Mavericks because `setproctitle` dependency fails on compilation step:
 
 > In file included from src/spt_status.h:13:
@@ -15,7 +15,7 @@ Problem
 >  __builtin___strlcpy_chk (dest, src, len, __darwin_obsz (dest))
 
 Fixing
-======
+------
 
 You can easily fix this, by setting following  environment variable:
 
