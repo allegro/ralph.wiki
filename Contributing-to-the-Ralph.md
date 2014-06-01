@@ -10,10 +10,10 @@ merged into mainstream repository.
 
 ### Coding standards
 
-1. We are pep8 http://www.python.org/dev/peps/pep-0008/ compatible.
-2. Indentation: 4 real spaces. No tabs.
-3. For docstrings - we are also http://www.python.org/dev/peps/pep-0257/ compatible
-4. Imports: keep imports well sorted! If line width>79 chars, break line using following notation:
+* We are pep8 http://www.python.org/dev/peps/pep-0008/ compatible.
+* Indentation: 4 real spaces. No tabs.
+* For docstrings - we are also http://www.python.org/dev/peps/pep-0257/ compatible
+* Imports: keep imports well sorted! If line width>79 chars, break line using following notation:
 
 BAD:
 
@@ -31,9 +31,9 @@ GOOD:
           NetworkTerminator,  # comma here is required!
      )
 
-5. Keep code as simple as possible.
-6. Don't use backslash to break the line, use ( and other breaking characters where possible to break line.
-7. Leave additional comma on the last line in case of this scenario:
+* Keep code as simple as possible.
+* Don't use backslash to break the line, use ( and other breaking characters where possible to break line.
+* Leave additional comma on the last line in case of this scenario:
 
 GOOD:
 
@@ -49,5 +49,5 @@ BAD:
         two=2
     )
 
-8. Line width must be <= 79 chars. 
-9. For Javascript linting we use JSHint(not JSLint).
+* Line width must be <= 79 chars. 
+* For Javascript linting we use JSHint(not JSLint).
