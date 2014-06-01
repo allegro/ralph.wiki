@@ -50,3 +50,4 @@ BAD:
     )
 
 8. Line width must be <= 79 chars. 
+9. For Javascript linting we use JSHint(not JSLint).
