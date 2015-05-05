@@ -1,4 +1,4 @@
-# Ralph 3.0 development plans
+## Asset & Core Unification
 
 Ralph 3.0 is road toward Ralph simplication. Currently in 2.x series Ralph consists of 2 modules integrated with each other. Assets module and Core module. Core module has 'Device' model which is populated by auto discovery. Assets module wich is focused on manual assets tracking has 'Asset' model. Integration between these 2 models can be difficult, since:
 
