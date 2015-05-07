@@ -40,7 +40,7 @@ Ralph 3.0 is road toward Ralph simplication.
 But there are 2 possible scenarios:
 
 * "One Shot Scan" - scan existing Asset from Asset interface - when you already added it from csv import, or purchase process, and it has management addresses assigned, you can scan its components and software.
-* "Networks Scan" - you want to know which Assets are not yet discovered or don't know they exist in your data center. In this case we reuse existing ui/networks scan to show you information about new ip addresses which appeared.
+* "Networks Scan" - you want to know which Assets are not yet discovered or you don't know they exist in your data center. In this case we reuse existing ui/networks scan to show you information about new ip addresses which appeared.
 
 In "Networks Scan" scenario alghoritm:
 * if no Asset uses detected management ip address, we will show it in red color(unknown device). You will have 2 options then: assign it with existing Asset, or create completely new Asset. After clicking on `New Asset`, it will guide you to generic Add Asset screen with prepopulated model name, hostname, and ip address. When you choose `Existing asset` you will select from Asset List existing Asset.
