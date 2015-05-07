@@ -3,7 +3,7 @@
 
 Q: Why there are 2 modules Core & Assets ? 
 
-`Core Discovery` was the first module which discovered Devices objects. It discovered basic device information which was not managed manually. After some time we needed to have full-featured manual asset tracking with Purchase process. `Discovery` module didn't manage Stock management(offline Assets), didn't have asset lifetime, status, warehouse management, license management, and support management with some financial info. 
+`Core Discovery` was the first module which discovered Devices objects. The purpose of this module was to discover  basic device information(components, configuration) which was not managed manually. After some time we needed to have full-featured manual asset tracking with Purchase process. `Discovery` module didn't manage Stock management(offline Assets), didn't have asset lifetime, status, warehouse management, license management, and support management with some financial info. 
 
 That's why we created `Asset` module brings some order to asset management, because it manages your asset lifetime easily:
 
