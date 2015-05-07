@@ -5,7 +5,7 @@ Q: Why there are 2 modules Core & Assets ?
 
 `Core Discovery` was the first module which discovered Devices objects. The purpose of this module was to discover  basic device information(components, configuration) which was not managed manually. After some time we needed to have full-featured manual asset tracking with Purchase process. `Discovery` module didn't manage Stock management(offline Assets), didn't have asset lifetime, status, warehouse management, license management, and support management with some financial info. 
 
-That's why we created `Asset` module brings some order to asset management, because it manages your asset lifetime easily:
+That's why we created `Asset` module to bring some order to asset management, because it manages your asset lifetime easily:
 
 * you purchase some hardware and put asset information manually
 * then you can discover some hardware information. But you need to assign scanned device information with Purchased Asset Information, to know, how it apperared in data center, what was the lifetime.
@@ -43,7 +43,14 @@ But there are 2 possible scenarios:
 * "Networks Scan" - you want to know which Assets are not yet discovered or don't know they exist in your data center. In this case we reuse existing ui/networks scan to show you information about new ip addresses which appeared.
 
 In "Networks Scan" scenario alghoritm:
-* if no Asset uses discoverd management ip address, we will show it in red color. You will have 2 options: existing or new Asset. After clicking on `New Asset`, it will guide you to Add Asset screen with prepopulated model name, hostname, and ip address. When you choose `Existing asset` you will select from Asset List existing Asset.
+* if no Asset uses detected management ip address, we will show it in red color(unknown device). You will have 2 options then: assign it with existing Asset, or create completely new Asset. After clicking on `New Asset`, it will guide you to generic Add Asset screen with prepopulated model name, hostname, and ip address. When you choose `Existing asset` you will select from Asset List existing Asset.
+
+Scan only touches following information:
+
+- asset components(processors, detected network cards, disk shares, disk mounts)
+- detected software(operating system, installed software)
+
+We leave out to you the decision what the correct model - we will only show you "detected model" as some form of hint, to have clean models database managed manually. So if you decide to keep it, you can so.
 
 
 ### Ralph 3.0 screenshots & models
