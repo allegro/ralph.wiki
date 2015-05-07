@@ -35,4 +35,4 @@ Ralph 3.0 is road toward Ralph simplication.
 
 ### Ralph 3.0 screenshots & models
 
-TBD
+![Admin panel](https://cloud.githubusercontent.com/assets/552398/7513812/8b33c912-f4b7-11e4-9f7f-129efeb334b4.png)
