@@ -1,10 +1,25 @@
 ## Asset & Core Unification
+## History of Ralph
 
-### Introduction
-Ralph 3.0 is road toward Ralph simplication. Currently in 2.x series Ralph consists of 2 modules integrated with each other. Assets module and Core module. Core module has 'Device' model which is populated by auto-discovery. Assets module is focused around manual assets tracking, and thus has 'Asset' model. Integration between these 2 models can be sometimes difficult, since:
+Discovery was the first module which discovered Devices objects. It discovered basic device information which was not managed manually. Then we created completely new module Assets management which was manually driven, so you could manage your asset lifetime, status, warehouse management, license management, and support management with some financial info. Asset module brings some order to asset management, because it manages your asset lifetime easily:
 
-- when doing manual work it requires you to add Assets model
-- then you configure it using second user interface on another Device model
+* you purchase some hardware and put asset information manually
+* then you can discover some hardware information. But you need to assign scanned device information with Purchased Asset Information, to know, how it apperared in data center, what was the lifetime.
+
+## Limitations of 2.x
+
+When you want to just discover new Data Center and start from scratch it is still possible but requires you to:
+
+* __import asset financial information first__
+* then scan networks and assign to the assets
+* dual models (Device and Asset) which handles separate information
+* dual models
+** Device type=Rack in Core, and Rack in Assets
+* Device type=DC in Core, DC model in Assets
+
+
+### Ralph 3.0 changes
+Ralph 3.0 is road toward Ralph simplication. 
 
 ## Changes in 3.x
 
