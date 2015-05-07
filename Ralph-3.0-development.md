@@ -28,10 +28,23 @@ Ralph 3.0 is road toward Ralph simplication.
 1. We integrate `ralph_assets` and `ralph` into one simple package 
 2. One base model - Asset, for use in Data Center area(child class DCAsset(Asset)), and Back Office area (BOAsset(Asset))
 3. We remove `Device` model and move all configuration attributes such as components, procesors, memory, disk to the `Asset` model
-4. Assets module has scan interface integrated. You can scan given asset by clickin 'Scan' button.
+4. Assets module has scan interface integrated. You can scan given asset by clicking 'Scan' button.
 5. Asset view page will have Cards interface which shows particular information such as Components, IP Addresses, Scan information.
 6. Todo: plan new scan interface for networks, or leave it as is.
 7. DC View visualization remains the same - it already uses assets visualization.
+
+### Ralph 3.0 Scanning
+
+1. Basically we reuse scan module, modifing only Device/Asset  models and addition process. If you add new device you will be always redirected to the 'Add asset form'. 
+
+But there are 2 possible scenarios:
+
+* "One Shot Scan" - scan existing Asset from Asset interface - when you already added it from csv import, or purchase process, and it has management addresses assigned, you can scan its components and software.
+* "Networks Scan" - you want to know which Assets are not yet discovered or don't know they exist in your data center. In this case we reuse existing ui/networks scan to show you information about new ip addresses which appeared.
+
+In "Networks Scan" scenario alghoritm:
+* if no Asset uses discoverd management ip address, we will show it in red color. You will have 2 options: existing or new Asset. After clicking on `New Asset`, it will guide you to Add Asset screen with prepopulated model name, hostname, and ip address. When you choose `Existing asset` you will select from Asset List existing Asset.
+
 
 ### Ralph 3.0 screenshots & models
 
