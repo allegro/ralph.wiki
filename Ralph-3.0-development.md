@@ -1,7 +1,7 @@
 ## Asset & Core Unification
 ### History background
 
-Discovery was the first module which discovered Devices objects. It discovered basic device information which was not managed manually. After some time we needed to have full-featured manual asset tracking with Purchase process. Discovery process didn't manage Stock management(offline Assets), didn't have asset lifetime, status, warehouse management, license management, and support management with some financial info. Asset module brings some order to asset management, because it manages your asset lifetime easily:
+`Core Discovery` was the first module which discovered Devices objects. It discovered basic device information which was not managed manually. After some time we needed to have full-featured manual asset tracking with Purchase process. `Discovery` process didn't manage Stock management(offline Assets), didn't have asset lifetime, status, warehouse management, license management, and support management with some financial info. That's why we created `Asset` module brings some order to asset management, because it manages your asset lifetime easily:
 
 * you purchase some hardware and put asset information manually
 * then you can discover some hardware information. But you need to assign scanned device information with Purchased Asset Information, to know, how it apperared in data center, what was the lifetime.
