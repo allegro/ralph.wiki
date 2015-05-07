@@ -1,7 +1,7 @@
 ## Asset & Core Unification
-## History of Ralph
+### History background
 
-Discovery was the first module which discovered Devices objects. It discovered basic device information which was not managed manually. Then we created completely new module Assets management which was manually driven, so you could manage your asset lifetime, status, warehouse management, license management, and support management with some financial info. Asset module brings some order to asset management, because it manages your asset lifetime easily:
+Discovery was the first module which discovered Devices objects. It discovered basic device information which was not managed manually. After some time we needed to have full-featured manual asset tracking with Purchase process. Discovery process didn't manage Stock management(offline Assets), didn't have asset lifetime, status, warehouse management, license management, and support management with some financial info. Asset module brings some order to asset management, because it manages your asset lifetime easily:
 
 * you purchase some hardware and put asset information manually
 * then you can discover some hardware information. But you need to assign scanned device information with Purchased Asset Information, to know, how it apperared in data center, what was the lifetime.
@@ -18,10 +18,8 @@ When you want to just discover new Data Center and start from scratch it is stil
 * Device type=DC in Core, DC model in Assets
 
 
-### Ralph 3.0 changes
+### Ralph 3.0 simplification
 Ralph 3.0 is road toward Ralph simplication. 
-
-## Changes in 3.x
 
 1. We integrate `ralph_assets` and `ralph` into one simple package 
 2. One base model - Asset, for use in Data Center area(child class DCAsset(Asset)), and Back Office area (BOAsset(Asset))
