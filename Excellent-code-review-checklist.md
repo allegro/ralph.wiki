@@ -8,6 +8,7 @@ Excellent code review checklist
 6. Hooray! Ready to merge!
 
 Excellent code review guideline:
+
 1. Up to 45 minutes spent on pull request.
 2. Take deep breath!
 2. Focus on potential technical debt, architecture, libraries used, security checks first. Leave "style" checking for linters - your time is too precious.
