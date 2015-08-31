@@ -1,4 +1,4 @@
-# Ralph manifesto "Zen of Ralph" by Marcin Kliks
+## Ralph manifesto "Zen of Ralph" by Marcin Kliks
 
 ## Focused scope
 
