@@ -21,7 +21,7 @@ Ralph is easy to extend. Developer has all the resources to integrate separate a
 
 ### Easy to install
 
-Ralph is easy to install, not requiring installation of other software apart from choosen distribution we support. That's why we always focus on native system package managers support, because Ralph is a tool for administrators who want this. 
+Ralph is easy to install, not requiring installation of other software apart from chosen distribution we support. That's why we always focus on native system package managers support, because Ralph is a tool for administrators who want this. 
 
 We provide other methods of installations such as Docker, but native packages support will be always provided.
 
