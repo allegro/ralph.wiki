@@ -11,7 +11,7 @@ Ralph package doesn't:
 * modify its state
 * depend on its type and flavor(Back Office, DC)
 
-Every mutating action should be delegated to the Ralph plugins packages.
+Every mutating action should be delegated to the separate applications.
 
 ### Self descriptive
 Ralph is easy to understand without excessive manual reading. User interface describes itself, providing descriptions of fields, reports, actions, forms, reducing the need to read manual.
