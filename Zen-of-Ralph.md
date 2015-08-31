@@ -1,0 +1,33 @@
+# Ralph manifesto "Zen of Ralph" by Marcin Kliks
+
+## Focused scope
+
+Ralph is a Single Point of Truth for your Infrastructure.
+
+The scope of Ralph is to securely store, and share all of inventory information, no matter what type of hardware and softare it contains.
+
+Ralph package doesn't:
+* orchestrate the infrastructure
+* modify its state
+* depend on its type and flavor
+
+Every mutating action should be delegated to the Ralph plugins packages.
+
+## Self descriptive
+Ralph is easy to understand without excessive manual reading. User interface describes itself, providing descriptions of fields, reports, actions, forms, reducing the need to read manual.
+
+## Easy to develop
+Ralph is easy to extend. Developer has all the resources to integrate separate applications integrated with Ralph, such as Scan,  dns orchestration, deployment and others without modifying Ralph package.
+
+## Easy to install
+
+Ralph is easy to install, not requiring installation of other software. That's why we always focus on native system package managers support, because Ralph is a tool for administrators who wants this. 
+
+We provide other methods of installations such as Docker, but native packages support will be always provided.
+
+## Simple 
+
+We try to limit total LOC of project, focusing on security. The less LOC, the higher quality of code. 
+Introducing new dependency into the setup.py needs BDFL acceptance in every case.
+
+
