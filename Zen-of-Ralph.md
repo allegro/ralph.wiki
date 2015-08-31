@@ -4,12 +4,12 @@
 
 Ralph is a Single Point of Truth for your Infrastructure.
 
-The scope of Ralph is to securely store, and share all of inventory information, no matter what type of hardware and softare it contains.
+The scope of Ralph is to securely store, and share all of inventory information, no matter what type of hardware and software it contains.
 
 Ralph package doesn't:
 * orchestrate the infrastructure
 * modify its state
-* depend on its type and flavor
+* depend on its type and flavor(Back Office, DC)
 
 Every mutating action should be delegated to the Ralph plugins packages.
 
@@ -17,7 +17,7 @@ Every mutating action should be delegated to the Ralph plugins packages.
 Ralph is easy to understand without excessive manual reading. User interface describes itself, providing descriptions of fields, reports, actions, forms, reducing the need to read manual.
 
 ### Easy to develop
-Ralph is easy to extend. Developer has all the resources to integrate separate applications integrated with Ralph, such as Scan,  dns orchestration, deployment and others without modifying Ralph package.
+Ralph is easy to extend. Developer has all the resources to integrate separate applications integrated with Ralph, such as Scan,  DNS orchestration, deployment and other, without modifying single line of Ralph package.
 
 ### Easy to install
 
@@ -29,5 +29,11 @@ We provide other methods of installations such as Docker, but native packages su
 
 We try to limit total LOC of project, focusing on security. The less LOC, the higher quality of code. 
 Introducing new dependency into the setup.py needs BDFL acceptance in every case.
+
+
+### Preconfigured
+
+Ralph has sane defaults reducing the need to configure it after installation. Install it and use OUTB.
+
 
 
