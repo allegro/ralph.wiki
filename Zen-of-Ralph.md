@@ -21,7 +21,7 @@ Ralph is easy to extend. Developer has all the resources to integrate separate a
 
 ### Easy to install
 
-Ralph is easy to install, not requiring installation of other software. That's why we always focus on native system package managers support, because Ralph is a tool for administrators who wants this. 
+Ralph is easy to install, not requiring installation of other software. That's why we always focus on native system package managers support, because Ralph is a tool for administrators who want this. 
 
 We provide other methods of installations such as Docker, but native packages support will be always provided.
 
@@ -30,10 +30,11 @@ We provide other methods of installations such as Docker, but native packages su
 We try to limit total LOC of project, focusing on security. The less LOC, the higher quality of code. 
 Introducing new dependency into the setup.py needs BDFL acceptance in every case.
 
-
 ### Preconfigured
 
 Ralph has sane defaults reducing the need to configure it after installation. Install it and use OUTB.
 
+### Open Source
 
+Ralph will be always Open Source, without handcrafting free and non-free version. Basically, the source you see, is the version we use at Allegro Group. Development will be always done in public, with the listening of the community. 
 
