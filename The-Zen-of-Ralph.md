@@ -9,7 +9,7 @@ The scope of Ralph should be to securely store, and share all of inventory infor
 Ralph package doesn't:
 * orchestrate the infrastructure
 * modify its state
-* depend on its type and flavor(Back Office, DC)
+* depend on its type and flavor (Back Office, DC)
 
 Every mutating action should be delegated to the separate applications.
 
@@ -32,7 +32,7 @@ Introducing new dependency into the setup.py needs BDFL acceptance in every case
 
 ### Preconfigured
 
-Ralph should have sane defaults reducing the need to configure it after installation. Install it and use OUTB.
+Ralph should have sane defaults reducing the need to configure it after installation. Install it and use OOTB.
 
 ### Open Source
 
