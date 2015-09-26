@@ -1,6 +1,7 @@
 # Ralph 3.0
 
 Release date: October 2015
+
 Features:
 * DC visualization [100%]
 * Generating PDF documents using the templates[75%]
@@ -10,6 +11,7 @@ Features:
 
 # Ralph 3.1
 Release date: November 2015
+
 Features:
 * Simple PING/SNMP discovery included OUTB
 * Separate package ralph-scan-addons for Ralph 2.x scan plugins
@@ -17,6 +19,7 @@ Features:
 
 # Ralph 3.2
 Release date: December 2015
+
 Features: 
 * Deployment plugin (ralph-deploy-terraform) using Terraform
 * General improvements and refinements
