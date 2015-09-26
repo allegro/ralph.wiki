@@ -1,22 +1,22 @@
 # Ralph 3.0
 
-Release date: till end of October
+Release date: October 2015
 Features:
-* DC visualization
-* Generating PDF documents using the templates
-* Manual hardware, components, connections tracking
-* simple CMDB interface for incidents, reports, changes
-* domains contracts tracking
+* DC visualization [100%]
+* Generating PDF documents using the templates[75%]
+* Manual hardware, components, connections tracking[50%]
+* simple CMDB interface for incidents, reports, changes[0%]
+* domains contracts tracking[70%]
 
 # Ralph 3.1
-Release date: till the end of November
+Release date: November 2015
 Features:
 * Simple PING/SNMP discovery included OUTB
 * Separate package ralph-scan-addons for Ralph 2.x scan plugins
 * General improvements (home page dashboards)
 
 # Ralph 3.2
-Release date: till the end of December
+Release date: December 2015
 Features: 
 * Deployment plugin (ralph-deploy-terraform) using Terraform
 * General improvements and refinements
