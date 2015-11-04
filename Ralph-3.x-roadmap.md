@@ -4,10 +4,10 @@ Release date: October 2015
 
 Features:
 * DC visualization [100%]
-* Generating PDF documents using the templates[75%]
+* Generating PDF documents using templates[100%]
 * Manual hardware, components, connections tracking[50%]
-* simple CMDB interface for incidents, reports, changes[0%]
-* domains contracts tracking[70%]
+* simple CMDB interface for incidents, reports, changes[90%]
+* domains contracts tracking[90%]
 
 # Ralph 3.1
 Release date: November 2015
