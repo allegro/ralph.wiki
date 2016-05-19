@@ -7,9 +7,9 @@ Features:
 Done:
 * DC visualization [100%]
 * Generating PDF documents using templates[100%]
-* Manual hardware, components [100%]
-* simple CMDB interface for incidents, reports, changes[100%]
-* domains contracts tracking[100%]
+* Manual hardware, components tracking [100%]
+* Simple CMDB interface for incidents, reports, changes[100%]
+* Domains contracts tracking[100%]
 * General improvements (home page dashboards) [100%]
 * Custom fields [100%]
 
