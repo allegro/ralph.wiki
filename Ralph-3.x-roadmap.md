@@ -17,6 +17,6 @@ Done:
 
 In progress:
 * Deployment system(DHCP generation, PXE preboot) [80%]
-* Discovery solution for discovering hardware components and mac addresses [80%]
+* Discovery client(https://github.com/allegro/ralph-cli) for discovering hardware components and mac addresses [80%]
 
 
