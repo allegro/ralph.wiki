@@ -5,9 +5,11 @@ Release date: end of May 2016
 Features:
 
 Done:
+* Backoffice and DC assets tracking [100%]
+* Licenses and supports tracking [100%]
 * DC visualization [100%]
 * Generating PDF documents using templates[100%]
-* Manual hardware, components tracking [100%]
+* Manual components tracking [100%]
 * Simple CMDB interface for incidents, reports, changes[100%]
 * Domains contracts tracking[100%]
 * General improvements (home page dashboards) [100%]
