@@ -1,13 +1,6 @@
-### Contributing patches
-
-We use github Pull Requests for accepting patches. Keep in mind a couple of rules to be successfully 
-merged into mainstream repository.
-
-1. Your Pull Requests should be well documented. Use description field to describe the purpose of the change.
-2. Your content should meet coding standards described below.
-
 ### Coding standards
 
+* Comment your code so your colleagues can understand it.
 * We are pep8 http://www.python.org/dev/peps/pep-0008/ compatible.
 * **Indentation: 4 real spaces. No tabs.** Seriously, Matt will lose it.
 * Make an effort to keep line width to within 79 characters.
