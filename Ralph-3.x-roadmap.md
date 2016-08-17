@@ -14,9 +14,7 @@ Done:
 * Domains contracts tracking[100%]
 * General improvements (home page dashboards) [100%]
 * Custom fields [100%]
+* Deployment system(DHCP generation, PXE preboot) [100%]
+* Discovery client(https://github.com/allegro/ralph-cli) for discovering hardware components and mac addresses [100%]
 
-In progress:
-* Deployment system(DHCP generation, PXE preboot) [80%]
-* Discovery client(https://github.com/allegro/ralph-cli) for discovering hardware components and mac addresses [80%]
-
-
+Hurray!
