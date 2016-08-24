@@ -1,5 +1,6 @@
 # Why so many models? Why not making models optional?
 
+Long answer:
 ## Why we provide so many models / schema ?
 
 We want to standarize objects as much as we can. So we provide a lot of models which are common in all tcp/ip networks and common dc/bo hardware.  When we standarize objects, we can provide a lot of functions on top of it. 
